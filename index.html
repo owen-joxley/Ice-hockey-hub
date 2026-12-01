@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Hockey Desk</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500&display=swap">
+
+</head>
+<body>
+<header>
+  <h1>My Hockey Desk</h1>
+  <p>Everything on ice in one place: the pros, the pipeline, and your own Tuesday night game.</p>
+</header>
+<div class="rink" aria-hidden="true"></div>
+<nav id="nav" aria-label="Sections">
+  <a href="#nhl">NHL</a><a href="#pwhl">PWHL</a><a href="#minors">Minors</a><a href="#beer-league">Beer league</a><a href="#more">Junior, college &amp; world</a>
+</nav>
+<main>
+
+<section id="nhl" data-teams="Teams I follow">
+  <h2>NHL</h2><p class="lead">Scores, standings, trades and the cap.</p>
+  <div class="srcs">
+    <a class="src" href="https://www.nhl.com/scores" target="_blank" rel="noopener"><b>NHL scores</b><span>Today’s games and results</span></a>
+    <a class="src" href="https://www.nhl.com/standings" target="_blank" rel="noopener"><b>Standings</b><span>Division, conference, wild card</span></a>
+    <a class="src" href="https://www.nhl.com/news" target="_blank" rel="noopener"><b>League news</b><span>Official headlines</span></a>
+    <a class="src" href="https://puckpedia.com" target="_blank" rel="noopener"><b>PuckPedia</b><span>Contracts, cap space, trades</span></a>
+    <a class="src" href="https://www.hockey-reference.com" target="_blank" rel="noopener"><b>Hockey-Reference</b><span>Stats and history</span></a>
+  </div>
+</section>
+
+<section id="pwhl" data-teams="Teams I follow">
+  <h2>PWHL</h2><p class="lead">Professional Women’s Hockey League.</p>
+  <div class="srcs">
+    <a class="src" href="https://www.thepwhl.com/en/stats/scores" target="_blank" rel="noopener"><b>PWHL scores</b><span>Results and schedule</span></a>
+    <a class="src" href="https://www.thepwhl.com/en/stats/standings" target="_blank" rel="noopener"><b>Standings</b><span>Points table</span></a>
+    <a class="src" href="https://www.thepwhl.com/en/news" target="_blank" rel="noopener"><b>PWHL news</b><span>Signings, draft, league updates</span></a>
+  </div>
+</section>
+
+<section id="minors" data-teams="Affiliates and prospects I watch">
+  <h2>Minors</h2><p class="lead">AHL and ECHL, where prospects get called up.</p>
+  <div class="srcs">
+    <a class="src" href="https://theahl.com" target="_blank" rel="noopener"><b>AHL</b><span>Scores, standings, call-ups</span></a>
+    <a class="src" href="https://www.echl.com" target="_blank" rel="noopener"><b>ECHL</b><span>Scores, standings, transactions</span></a>
+    <a class="src" href="https://www.eliteprospects.com" target="_blank" rel="noopener"><b>Elite Prospects</b><span>Player profiles and rosters</span></a>
+  </div>
+</section>
+
+<section id="beer-league" data-teams="My team and rivals">
+  <h2>Beer league</h2><p class="lead">Log your own games. Saved in this browser only.</p>
+  <div class="stats" id="stats"></div>
+  <h3>Log a game</h3>
+  <div class="row">
+    <div><label for="gd">Date</label><input id="gd" type="date"></div>
+    <div><label for="go">Opponent</label><input id="go" type="text" placeholder="Name"></div>
+    <div><label for="gf">Goals for</label><input id="gf" type="number" min="0" value="0"></div>
+    <div><label for="ga">Goals against</label><input id="ga" type="number" min="0" value="0"></div>
+    <div><label for="mg">My goals</label><input id="mg" type="number" min="0" value="0"></div>
+    <div><label for="ma">My assists</label><input id="ma" type="number" min="0" value="0"></div>
+  </div>
+  <label for="gn">Note</label><input id="gn" type="text" placeholder="Best moment, who bought the beers">
+  <button id="add">Save game</button>
+  <h3>Game log</h3><div id="log"></div>
+</section>
+
+<section id="more" data-teams="Prospects and tournaments to watch">
+  <h2>Junior, college &amp; world</h2><p class="lead">Where the next players and tournaments come from.</p>
+  <div class="srcs">
+    <a class="src" href="https://www.chl.ca" target="_blank" rel="noopener"><b>CHL</b><span>OHL, WHL and QMJHL</span></a>
+    <a class="src" href="https://www.ushl.com" target="_blank" rel="noopener"><b>USHL</b><span>US junior hockey</span></a>
+    <a class="src" href="https://www.uscho.com" target="_blank" rel="noopener"><b>College Hockey News</b><span>NCAA men’s and women’s</span></a>
+    <a class="src" href="https://www.iihf.com" target="_blank" rel="noopener"><b>IIHF</b><span>World Championships, Olympics, juniors</span></a>
+  </div>
+</section>
+
+<h3>My notes for this section</h3>
+<label for="teams" id="teamsLabel">Teams I follow</label>
+<input id="teams" type="text">
+<label for="notes">Notes and reminders</label>
+<textarea id="notes" placeholder="Games to watch, trade rumors, things to check later"></textarea>
+<div class="saved" id="saved" aria-live="polite"></div>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
